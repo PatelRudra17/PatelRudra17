@@ -81,6 +81,25 @@ const rudra = {
 
 ---
 
+## Featured Projects
+
+<div align="center">
+
+| Project | Tech Stack | Description |
+|---------|-----------|-------------|
+| [AI Agent](https://github.com/PatelRudra17/Ai-Agent-) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Intelligent AI agent for task automation and decision making |
+| [Code Review & Bug Fixer Tool](https://github.com/PatelRudra17/Code-review-Bugs-Fixer-Tool) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Automated code review and bug detection tool |
+| [Online Doctor Appointment System](https://github.com/PatelRudra17/Online-Doctor-Appointment-System) | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) | Full stack healthcare platform for booking doctor appointments |
+| [C4ISR Systems](https://github.com/PatelRudra17/C4ISR-systems) | ![MERN](https://img.shields.io/badge/MERN-0d1117?style=flat-square&logo=react&logoColor=61DAFB) | Command, Control, Communications & Intelligence system |
+| [Bus Management System](https://github.com/PatelRudra17/Bus-Management-System) | ![MERN](https://img.shields.io/badge/MERN-0d1117?style=flat-square&logo=react&logoColor=61DAFB) | Transport management system with route & schedule tracking |
+| [User Auth & File Storage](https://github.com/PatelRudra17/user-authentication-file-storage) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) | Secure authentication system with cloud file storage |
+| [Talent League](https://github.com/vandit-cloud/talent-league) | ![MERN](https://img.shields.io/badge/MERN-0d1117?style=flat-square&logo=react&logoColor=61DAFB) | Talent discovery & recruitment platform (collaborative) |
+| [Python Projects](https://github.com/PatelRudra17/pyhton-project) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Collection of Python scripts and automation tools |
+
+</div>
+
+---
+
 ## GitHub Analytics
 
 <div align="center">
